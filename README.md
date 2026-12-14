@@ -1,27 +1,15 @@
 ![Anthony Coelho | Enterprise architecture and software engineering](./anthony-coelho.png)
 
-I’m Anthony, a software engineer and Head of Enterprise Architecture. My background is in C# and .NET development. Today I lead architecture for systems that support organ transplantation across the United States.
+I’m Anthony Coelho, **Founder and Chair of the Board at [conscendo](https://github.com/Conscendo-Consulting)**.
 
-I’m also the founder and chair of the board at [conscendo](https://github.com/Conscendo-Consulting), where I help guide our investments in engineering skills and technology.
+I help decide which engineering skills we develop and which tools we invest in. I draw on my background in software engineering and enterprise architecture to guide those decisions.
 
-## From code to enterprise architecture
+## My focus at conscendo
 
-At GEICO, I helped shape the move to Azure. I worked with engineers to test Terraform modules and deployment pipelines before teams adopted them across the organization.
+- **Cloud platforms** · I look for ways to make secure Azure environments easier for teams to build and operate.
+- **Application modernization** · I encourage teams to start with one capability they can improve and release independently.
+- **AI in software delivery** · I’m interested in how coding agents affect the time engineers spend writing, reviewing and testing changes.
 
-In healthcare, my focus is on how systems share information. A transplant center and an organ procurement organization can use different software and still need the same information at the same moment. That’s what draws me to API design, event-driven systems and resilient cloud platforms.
+Across all three, I encourage our teams to test ideas early with clients and build systems their engineers can maintain and adapt.
 
-## Tools and technologies
-
-<img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/engineering.svg" width="620" alt="Azure, Terraform, APIs and CI/CD">
-
-- **Software** · C#, .NET, ASP.NET Web API, SQL Server
-- **Cloud and automation** · Azure, AWS, Google Cloud, Terraform, CI/CD
-- **Identity** · OAuth, OpenID Connect, Auth0, Okta
-
-Lately, I’ve been exploring how coding agents change the work of reviewing, testing and delivering software.
-
-## Beyond the keyboard
-
-I’m a lifelong space and engineering geek. Flight research is a particular favorite because it brings software, hardware and the physics of the real world together.
-
-[LinkedIn](https://www.linkedin.com/in/acoelho) · [conscendo](https://conscendoconsulting.com)
+[Visit conscendo](https://conscendoconsulting.com) · [Explore our work on GitHub](https://github.com/Conscendo-Consulting)
